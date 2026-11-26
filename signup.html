@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | BIZEASE ISABELA Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrapper">
+      <section class="form-card">
+        <h2>Create Account</h2>
+        <p>New applicants can create a username and password before submitting their permit application.</p>
+
+        <form id="signup-form" class="register-php" method="post" action="signup_process.php">
+          <label>First Name</label>
+          <input name="FirstName" id="signup-firstname" type="text" placeholder="Enter your first name" required />
+
+          <label>Last Name</label>
+          <input name="LastName" id="signup-lastname" type="text" placeholder="Enter your last name" required />
+
+          <label>Email</label>
+          <input name="Email" id="signup-email" type="email" placeholder="Enter your email" required />
+
+          <label>Password</label>
+          <input name="Password" id="signup-password" type="password" placeholder="Choose a password" required />
+
+          <label>Confirm Password</label>
+          <input name="ConfirmPassword" id="signup-confirm-password" type="password" placeholder="Re-enter password" required />
+
+          <button class="secondary" name="signUp" type="submit">Create Account</button>
+        </form>
+
+        <hr style="margin: 24px 0;" />
+
+        <p>After creating your account, sign in to access your user dashboard and submit a business permit application.</p>
+      </section>
+
+      <aside class="panel">
+        <h3>Applicant Dashboard</h3>
+        <p>Your application status will appear here after submission.</p>
+        <div class="status-list">
+          <div class="status-item"><strong>Pending Review</strong><br />Documents are being checked.</div>
+          <div class="status-item"><strong>Inspection Scheduled</strong><br />BPLO staff will verify your location.</div>
+          <div class="status-item"><strong>Permit Ready</strong><br />You can print or download your permit.</div>
+        </div>
+
+        <div class="map-placeholder">Interactive GIS Map Placeholder</div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

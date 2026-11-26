@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Applicant Dashboard | Isabela BOSS Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero no-print" style="padding-bottom: 32px;">
+      <nav class="navbar">
+        <div class="brand">Isabela BOSS Portal</div>
+        <div class="nav-links">
+          <a class="btn secondary" href="index.html">Home</a>
+          <a class="btn secondary" href="dashboard.html">Dashboard</a>
+          <button class="secondary" type="button" data-logout>Log Out</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="no-print" data-dashboard>
+      <section class="section">
+        <h2>Welcome, <span data-user-name>Applicant</span></h2>
+        <p>This is your personal applicant view. Your permit progress and payments are shown here.</p>
+      </section>
+
+      <section class="cards">
+        <article class="card">
+          <h3>Your Permit</h3>
+          <p>Permit ID: <strong data-permit-id>Not started yet</strong></p>
+          <p>Permit Holder: <strong data-permit-holder>Not assigned</strong></p>
+          <p>Approved At: <strong data-permit-approved>Not approved yet</strong></p>
+          <p>Status: <strong data-permit-status>No permit started yet</strong></p>
+          <p>Permit Type: <strong data-permit-type>Monthly</strong></p>
+          <p>Permit Amount: <strong data-permit-amount>₱0.00</strong></p>
+          <p>Payment Status: <strong data-payment-status>Not required</strong></p>
+          <p>Payment Due: <strong data-payment-due>Not set</strong></p>
+          <p class="notification-message" data-user-notification style="display:none; margin: 16px 0; font-weight:600; color:#1a5e7f;"></p>
+          <button class="primary" type="button" data-print-permit style="display:none; margin-right: 10px;">Print Permit</button>
+          <button class="primary" type="button" data-pay-now>Pay Now</button>
+        </article>
+        <article class="card">
+          <h3>Business Permit Application</h3>
+          <p id="application-note">Signed in as a user. You can submit your permit application below.</p>
+          <form id="application-form" class="form-grid">
+            <label>Business Owner Name</label>
+            <input id="owner-name" type="text" placeholder="Juan Dela Cruz" required />
+
+            <label>Business Name</label>
+            <input id="business-name" type="text" placeholder="Example Trading" required />
+
+            <label>Business Category</label>
+            <select>
+              <option>Retail</option>
+              <option>Service</option>
+              <option>Food and Beverage</option>
+            </select>
+
+            <label>Choose Permit Duration</label>
+            <select id="permit-type-select" required>
+              <option value="">Select monthly or yearly permit</option>
+              <option value="Monthly">Monthly Permit - ₱1,500</option>
+              <option value="Yearly">Yearly Permit - ₱12,000</option>
+            </select>
+
+            <label>Barangay</label>
+            <input type="text" placeholder="Enter Barangay" required />
+
+            <label>Location Coordinates</label>
+            <input id="coordinates-input" type="text" placeholder="10.2110, 122.9892" />
+
+            <label>Upload Requirements</label>
+            <input type="file" multiple />
+            <input type="file" multiple />
+            <input type="file" multiple />
+
+            <label>Additional Notes</label>
+            <textarea rows="4" placeholder="Describe your business activity and requirements"></textarea>
+
+            <button class="primary" type="submit">Submit Application</button>
+          </form>
+        </article>
+        <article class="card">
+          <h3>Permit Timeline</h3>
+          <p>Step 1: Application submitted</p>
+          <p>Step 2: BPLO review</p>
+          <p>Step 3: Inspection and payment</p>
+        </article>
+        <article class="card">
+          <h3>Documents</h3>
+          <p>Business permit form</p>
+          <p>Barangay clearance</p>
+          <p>Tax identification card</p>
+        </article>
+      </section>
+    </main>
+
+    <section id="print-permit-sheet" class="print-sheet print-only" aria-hidden="true">
+      <div class="print-header">
+        <div class="print-title">Municipality of Isabela</div>
+        <div class="print-subtitle">Business Permit Certificate</div>
+      </div>
+      <div class="print-info">
+        <div class="print-row"><span>Permit ID:</span> <strong data-print-permit-id>--</strong></div>
+        <div class="print-row"><span>Permit Holder:</span> <strong data-print-permit-holder>--</strong></div>
+        <div class="print-row"><span>Approved At:</span> <strong data-print-permit-approved>--</strong></div>
+        <div class="print-row"><span>Business Name:</span> <strong data-print-business-name>--</strong></div>
+        <div class="print-row"><span>Owner Name:</span> <strong data-print-owner-name>--</strong></div>
+        <div class="print-row"><span>Permit Type:</span> <strong data-print-permit-type>--</strong></div>
+        <div class="print-row"><span>Permit Amount:</span> <strong data-print-permit-amount>--</strong></div>
+        <div class="print-row"><span>Payment Status:</span> <strong data-print-payment-status>--</strong></div>
+        <div class="print-row"><span>Payment Due:</span> <strong data-print-payment-due>--</strong></div>
+        <div class="print-row"><span>Barangay:</span> <strong data-print-barangay>--</strong></div>
+        <div class="print-row"><span>Location Coordinates:</span> <strong data-print-coordinates>--</strong></div>
+      </div>
+      <div class="print-footer">
+        <p>This permit is officially issued by the Municipality of Isabela BPLO.</p>
+        <p>Printed on: <span data-print-generated-at></span></p>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

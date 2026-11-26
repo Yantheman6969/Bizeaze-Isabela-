@@ -1,0 +1,86 @@
+body.assessor-green
+{background:linear-gradient(145deg,#eff6ea,#e8f2f5)}
+body.assessor-green .app-shell
+{background:transparent}
+body.assessor-green .topbar
+{border-color:#d9e7cf;background:#fff}
+body.assessor-green .brand-mark,body.assessor-green .primary-action
+{background:#526d31}
+
+body.assessor-green .dashboard-main
+{max-width:1100px;margin:auto}
+body.assessor-green .container
+{border:1px solid #d9e7cf;
+    border-radius:0;background:#fff;
+    box-shadow:0 14px 34px rgba(55,86,49,.12)}
+    body.assessor-green .list-hero h1,body.assessor-green .eyebrow
+    {color:#435d2a}
+    body.assessor-green .queue-total
+    {border-radius:0;background:#526d31}
+    
+    body.assessor-green .application-card
+    {display:block;
+        margin:18px 0;
+        padding:0;
+        border:1px solid #d9e7cf;
+        border-radius:0;
+        background:#f8fbf5;
+        box-shadow:none;
+        overflow:hidden
+    }
+    body.assessor-green .application-card h3
+    {margin:0;
+        padding:16px 18px;
+        color:#435d2a;
+        background:#edf4df;
+        border-bottom:1px solid #d9e7cf;
+        font-size:14px;
+        letter-spacing:.08em;
+        text-transform:uppercase
+    }
+    body.assessor-green .application-card p
+    {
+        margin:0;
+        padding:14px 18px;
+        border-bottom:1px solid #d9e7cf;
+        background:#fff;
+        font-size:12px;
+        line-height:1.6
+    }
+    body.assessor-green .application-card p:nth-of-type(even)
+    {
+        background:#f4faf2
+    }
+    body.assessor-green .application-card p strong
+    {display:block;
+        margin-bottom:4px;
+        color:#435d2a;
+        font-size:9px;
+        letter-spacing:.08em;
+        text-transform:uppercase
+    }
+    body.assessor-green .application-card br
+    {display:none
+    }
+    body.assessor-green .application-action
+    {
+        display:flex;
+        justify-content:center;
+        margin:18px;
+        padding:13px;
+        border-radius:0;
+        color:#fff;
+        background:#526d31;
+        font-weight:700
+    }
+    body.assessor-green .review-layout
+    {
+        max-width:920px
+    }
+    body.assessor-green .review-layout>p:not(.message),body.assessor-green .assessment-field
+    {
+        border-radius:0!important}@media
+        (max-width:700px)
+        {body.assessor-green .application-card
+            {grid-template-columns:1fr}}
+

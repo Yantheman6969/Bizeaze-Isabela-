@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Keep PHP API and standalone login available from Apache.
+RewriteRule ^api(?:/|$) - [L]
+RewriteRule ^login\.html$ - [L]
+RewriteRule ^dist(?:/|$) - [L]
+
+# Serve the Vite production bundle from dist/ when running under XAMPP.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ dist/$1 [L]
+RewriteRule ^$ /bizease/login.php?v=20260929 [R=302,L]
